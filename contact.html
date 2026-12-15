@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Jiya Mal</title>
+<meta name="description" content="Contact Jiya Mal, a student from Kolkata with experience in data annotation.">
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #f7f8fa;
+    margin: 0;
+  }
+
+  /* Page width */
+  .wrap {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Top bar */
+  header {
+    background-color: #1f4fff;
+    padding: 15px 0;
+  }
+
+  nav {
+    display: inline;
+  }
+
+  nav a {
+    color: white;
+    margin-right: 15px;
+  }
+
+  nav a[aria-current="page"] {
+    font-weight: bold;
+    text-decoration: underline;
+  }
+
+  /* Headings */
+  h1 {
+    font-size: 42px;
+  }
+
+  h2 {
+    margin-top: 40px;
+    color: #1f4fff;
+  }
+
+  main {
+    padding: 30px 0;
+  }
+
+  .lede {
+    font-size: 20px;
+  }
+
+  a {
+    color: #1f4fff;
+  }
+
+  /* Contact form */
+  .form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+  }
+
+  .form input,
+  .form textarea {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    border: 1px solid #999999;
+    background-color: #ffffff;
+    color: #222222;
+  }
+
+  .form textarea {
+    min-height: 140px;
+    resize: vertical;
+  }
+
+  .form button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    font-size: 16px;
+    background-color: #1f4fff;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+
+  .form button:hover {
+    background-color: #1639c4;
+  }
+
+  .form input:focus,
+  .form textarea:focus,
+  .form button:focus {
+    outline: 3px solid #1f4fff;
+    outline-offset: 2px;
+  }
+
+  /* Other ways to reach me */
+  dl.contact {
+    margin: 0;
+  }
+
+  dl.contact dt {
+    font-weight: bold;
+    margin-top: 15px;
+  }
+
+  dl.contact dd {
+    margin: 0;
+    color: #666666;
+    overflow-wrap: anywhere;
+  }
+
+  /* Footer */
+  footer {
+    border-top: 1px solid #cccccc;
+    padding: 20px 0;
+    color: #666666;
+    font-size: 15px;
+  }
+</style>
+</head>
+<body>
+
+<header class="site"><div class="wrap">
+<nav aria-label="Main">
+<a href="index.html">Home</a>
+<a href="contact.html" aria-current="page">Contact</a>
+<a href="skills.html">Skills</a>
+</nav>
+</div></header>
+
+<main><div class="wrap">
+<h1>Contact</h1>
+<p class="lede">Send me a message and I'll get back to you.</p>
+
+<form id="contactForm" class="form">
+<label for="name">Name</label>
+<input type="text" id="name" required>
+
+<label for="email">Email</label>
+<input type="email" id="email" required>
+
+<label for="message">Message</label>
+<textarea id="message" rows="6" required></textarea>
+
+<button type="submit">Send</button>
+</form>
+
+<p><a class="back-home-link" href="index.html">Back to home</a></p>
+
+<h2>Other ways to reach me</h2>
+<dl class="contact">
+<dt>Linkedin</dt>
+<dd><a href="https://www.linkedin.com/in/jiya-mal/">linkedin.com/in/jiya-mal</a></dd>
+<dt>Location</dt>
+<dd>Kolkata, West Bengal, India</dd>
+</dl>
+</div></main>
+
+<footer><div class="wrap">&copy; 2026 Jiya Mal &middot; Kolkata, India</div></footer>
+<script src="scrpt.js"></script>
+</body>
+</html>

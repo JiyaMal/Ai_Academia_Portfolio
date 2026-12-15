@@ -1,0 +1,215 @@
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #f7f8fa;
+  margin: 0;
+}
+
+/* Page width */
+.wrap {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Top bar */
+header {
+  background-color: #1f4fff;
+  padding: 15px 0;
+}
+
+.brand {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-right: 30px;
+}
+
+nav {
+  display: inline;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+}
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Headings */
+h1 {
+  font-size: 42px;
+}
+
+h2 {
+  margin-top: 40px;
+  color: #1f4fff;
+}
+
+main {
+  padding: 30px 0;
+}
+
+.lede {
+  font-size: 20px;
+}
+
+/* Projects list */
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  border-top: 1px solid #cccccc;
+  padding: 15px 0;
+}
+
+/* Education */
+.timeline {
+  border-left: 3px solid #1f4fff;
+  padding-left: 20px;
+  list-style: none;
+}
+
+.when {
+  color: #666666;
+}
+
+/* Skills */
+.skills {
+  list-style: none;
+  padding: 0;
+}
+
+.skills li {
+  display: inline-block;
+  border: 1px solid #999999;
+  padding: 5px 12px;
+  margin: 0 8px 8px 0;
+}
+
+/* Contact form */
+.form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.form button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  font-size: 16px;
+  background-color: #1f4fff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid #cccccc;
+  padding: 20px 0;
+  color: #666666;
+  font-size: 15px;
+}
+
+/* Dark mode button */
+#theme-btn {
+  float: right;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+
+/* Dark mode colors (added by script.js) */
+body.dark {
+  background-color: #111111;
+  color: #eeeeee;
+}
+
+body.dark h2 {
+  color: #8fa8ff;
+}
+
+body.dark .form input,
+body.dark .form textarea {
+  background-color: #222222;
+  color: #eeeeee;
+}
+.form textarea {
+  min-height: 140px;
+  resize: vertical;
+  font-family: Arial, sans-serif;
+}
+
+.form input,
+.form textarea {
+  border: 1px solid #999999;
+  background-color: #ffffff;
+  color: #222222;
+}
+
+.form input:focus,
+.form textarea:focus,
+.form button:focus {
+  outline: 3px solid #1f4fff;
+  outline-offset: 2px;
+}
+
+.form button:hover {
+  background-color: #1639c4;
+}
+
+.back-home-link {
+  color: #1f4fff;
+}
+
+/* Other ways to reach me */
+dl.contact {
+  margin: 0;
+}
+
+dl.contact dt {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+dl.contact dd {
+  margin: 0;
+  color: #666666;
+  overflow-wrap: anywhere;
+}
+
+dl.contact a {
+  color: #1f4fff;
+}
+
+/* Dark mode (matches the body.dark rules already in style.css) */
+body.dark .form input,
+body.dark .form textarea {
+  border-color: #555555;
+}
+
+body.dark .back-home-link,
+body.dark dl.contact a {
+  color: #8fa8ff;
+}
+
+body.dark dl.contact dd {
+  color: #bbbbbb;
+}
